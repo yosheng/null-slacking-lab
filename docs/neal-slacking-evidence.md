@@ -28,6 +28,24 @@
 
 ![](assets/neal-slacking-evidence/2026-03-13-20-01-09-image.png) 
 
+## 11/30
+
+早上例會報告: 上周五都在開會，今天為開始看跨區關懷並整理設計文件
+
+實際上今天一行公司的程式碼都沒也全部都在做自己的專案
+
+![](assets/neal-slacking-evidence/2026-11-30-22-09-41-image.png)
+
+明明需求都延遲了他還有空做自己東西?
+
+![](assets/neal-slacking-evidence/2026-11-30-22-10-16-image.png) 
+
+甚至還能炒股
+
+![](assets/neal-slacking-evidence/2026-11-30-22-11-22-image.png) 
+
+ 
+
 ## 10/6
 
 早上例會報告: 昨天 BizForm 有更新東西是破壞性更新，Dev API 要調整需要兩天，變成有些參數一定要帶才正常。
